@@ -1,0 +1,16 @@
+# 環境變數（含敏感設定，不推上 GitHub）
+.env
+
+# 爬蟲產生的報告資料
+flight_reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# macOS
+.DS_Store
